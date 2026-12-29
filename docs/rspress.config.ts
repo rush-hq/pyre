@@ -15,7 +15,7 @@ export default defineConfig({
       {
         icon: 'github',
         mode: 'link',
-        content: 'https://github.com/orbitaldrift/pyre',
+        content: 'https://github.com/rush-hq/pyre',
       },
     ],
   },

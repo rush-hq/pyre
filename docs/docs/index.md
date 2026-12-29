@@ -11,7 +11,7 @@ hero:
       link: /guide/
     - theme: alt
       text: GitHub
-      link: https://github.com/orbitaldrift/pyre
+      link: https://github.com/rush-hq/pyre
   image:
     src: /odrift-logo.png
     alt: Logo
