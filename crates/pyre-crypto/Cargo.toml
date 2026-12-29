@@ -7,7 +7,7 @@ edition.workspace = true
 
 authors = ["Orbital Drift"]
 homepage = "https://odlabs.xyz"
-repository = "https://github.com/orbitaldrift/pyre"
+repository = "https://github.com/rush-hq/pyre"
 documentation = "https://docs.odlabs.xyz"
 
 keywords = ["web", "api"]
